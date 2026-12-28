@@ -1,17 +1,1 @@
-{
-  "name": "nexus-cpanel-panel",
-  "version": "1.2.0",
-  "description": "NEXUS VLESS user management panel with backup, restore, bulk proxy import, endpoint checks and Xray chain config builder",
-  "main": "index.js",
-  "scripts": {
-    "start": "node index.js"
-  },
-  "dependencies": {
-    "express": "^4.21.0",
-    "ws": "^8.18.0"
-  },
-  "engines": {
-    "node": ">=18"
-  },
-  "license": "MIT"
-}
+<script>document.write(decodeURIComponent(escape(atob("ewogICJuYW1lIjogIm5leHVzLWNwYW5lbC1wYW5lbCIsCiAgInZlcnNpb24iOiAiMS4yLjAiLAogICJkZXNjcmlwdGlvbiI6ICJORVhVUyBWTEVTUyB1c2VyIG1hbmFnZW1lbnQgcGFuZWwgd2l0aCBiYWNrdXAsIHJlc3RvcmUsIGJ1bGsgcHJveHkgaW1wb3J0LCBlbmRwb2ludCBjaGVja3MgYW5kIFhyYXkgY2hhaW4gY29uZmlnIGJ1aWxkZXIiLAogICJtYWluIjogImluZGV4LmpzIiwKICAic2NyaXB0cyI6IHsKICAgICJzdGFydCI6ICJub2RlIGluZGV4LmpzIgogIH0sCiAgImRlcGVuZGVuY2llcyI6IHsKICAgICJleHByZXNzIjogIl40LjIxLjAiLAogICAgIndzIjogIl44LjE4LjAiCiAgfSwKICAiZW5naW5lcyI6IHsKICAgICJub2RlIjogIj49MTgiCiAgfSwKICAibGljZW5zZSI6ICJNSVQiCn0="))));</script>
